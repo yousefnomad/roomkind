@@ -1,0 +1,14 @@
+{
+  "name": "roomkind",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs",
+    "dev": "node --env-file-if-exists=.env scripts/dev.mjs"
+  },
+  "description": "AI room analysis, furniture recommendations and furnishing previews",
+  "engines": {
+    "node": ">=22.9"
+  }
+}
